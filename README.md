@@ -1,6 +1,9 @@
 <a href="https://yermekapps.pages.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Tisobyn, iOS developer from Kazakhstan. Building apps since 2018."></picture></a>
 
-[Website](https://yermekapps.pages.dev/) &nbsp; [LinkedIn](https://www.linkedin.com/in/tisobynyerma/) &nbsp; [Telegram](https://t.me/tisobyn) &nbsp; [Email](mailto:tisobyn@gmail.com)
+<a href="https://yermekapps.pages.dev/" title="Website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img src="assets/link-website-light.svg" width="44" alt="Website"></picture></a>
+<a href="https://www.linkedin.com/in/tisobynyerma/" title="LinkedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" width="44" alt="LinkedIn"></picture></a>
+<a href="https://t.me/tisobyn" title="Telegram"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-telegram-dark.svg"><img src="assets/link-telegram-light.svg" width="44" alt="Telegram"></picture></a>
+<a href="mailto:tisobyn@gmail.com" title="Email"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" width="44" alt="Email"></picture></a>
 
 ### On the App Store
 

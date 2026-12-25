@@ -24,6 +24,14 @@ ICONS = {
     "site": "M7 17L17 7M9 7h8v8",
 }
 
+# Contact buttons, 24x24 line icons
+LINKS = {
+    "website": "M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18",
+    "linkedin": "M6 10v9M6 5.5v.01M11 19v-9M11 14c0-5 8-5.5 8 0v5",
+    "telegram": "M21 4L3 11l6 2.5L18 7l-6.5 8L18 20zM9 13.5V20l3-3.5",
+    "email": "M3 5h18v14H3zM3 6l9 7 9-7",
+}
+
 # file, icon, name, two description lines, tech
 STORE = [
     ("smart-print", "print", "Smart Print", "Print and edit documents and photos.", "Save sites and contacts as PDF.", "MVVM / Realm / App Extension"),
@@ -116,12 +124,19 @@ def own_card(t, i, name, status, text):
 </g>""")
 
 
+def link_button(t, i, name):
+    return svg(44, 44, t, name.capitalize(), f"""{frame(44, 44, t)}
+<g transform="translate(11 11) scale(.917)"><path class="draw" style="animation-delay:{i * .12:.2f}s" pathLength="1" d="{LINKS[name]}" fill="none" stroke="{t['fg']}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>""")
+
+
 OUT.mkdir(exist_ok=True)
 for theme, t in THEMES.items():
     def save(name, content):
         (OUT / f"{name}-{theme}.svg").write_text(content, encoding="utf-8")
 
     save("hero", hero(t))
+    for i, name in enumerate(LINKS):
+        save(f"link-{name}", link_button(t, i, name))
     for i, (file, *card) in enumerate(STORE):
         save(file, store_card(t, i, *card))
     save(SITE[0], store_card(t, len(STORE), *SITE[1:], accent=True))
