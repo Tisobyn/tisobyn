@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 100" width="410" height="100" role="img" aria-label="Qorym (iPhone, in progress). All your stocks and brokers in one place.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#f1f3f4}
+.d{fill:#a2a9af;font-size:15px}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#a2a9af;font-size:12px}
+.in{animation:in .8s cubic-bezier(.2,.7,.2,1) backwards}
+.draw{stroke-dasharray:1;animation:draw 1.4s .3s cubic-bezier(.6,0,.2,1) backwards}
+.grow{animation:grow 2.4s .5s cubic-bezier(.6,0,.2,1) backwards}
+.slide{animation:slide 2.4s .5s cubic-bezier(.6,0,.2,1) backwards}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 3.2s 3s ease-out infinite backwards}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes slide{from{transform:translateX(-812px)}}
+@keyframes pulse{from{opacity:.6;transform:scale(1)}70%,to{opacity:0;transform:scale(3.4)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="409" height="91" rx="10" fill="#15181b" stroke="#30353a"/>
+<g class="in" style="animation-delay:0.16s">
+<text x="22" y="39" font-size="18" font-weight="600" letter-spacing="-.2">Qorym</text>
+<text class="m" x="388" y="38" text-anchor="end">iPhone, in progress</text>
+<text class="d" x="22" y="66">All your stocks and brokers in one place.</text>
+</g>
+</svg>

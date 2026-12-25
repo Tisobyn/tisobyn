@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 250" width="840" height="250" role="img" aria-label="Tisobyn, iOS developer from Kazakhstan. Building apps since 2018.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#f1f3f4}
+.d{fill:#a2a9af;font-size:15px}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#a2a9af;font-size:12px}
+.in{animation:in .8s cubic-bezier(.2,.7,.2,1) backwards}
+.draw{stroke-dasharray:1;animation:draw 1.4s .3s cubic-bezier(.6,0,.2,1) backwards}
+.grow{animation:grow 2.4s .5s cubic-bezier(.6,0,.2,1) backwards}
+.slide{animation:slide 2.4s .5s cubic-bezier(.6,0,.2,1) backwards}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 3.2s 3s ease-out infinite backwards}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes slide{from{transform:translateX(-812px)}}
+@keyframes pulse{from{opacity:.6;transform:scale(1)}70%,to{opacity:0;transform:scale(3.4)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<text class="in" x="-4" y="74" font-size="92" font-weight="700" letter-spacing="-4">Tisobyn</text>
+<text class="in" style="animation-delay:.12s" x="1" y="120" font-size="22">iOS developer from Kazakhstan.</text>
+<text class="in" style="animation-delay:.2s;fill:#a2a9af" x="1" y="150" font-size="22">Building apps since 2018.</text>
+<path d="M1.0 206v22M8.5 206v7M16.0 206v7M23.6 206v7M31.1 206v7M38.6 206v7M46.1 206v13M53.6 206v7M61.1 206v7M68.7 206v7M76.2 206v7M83.7 206v7M91.2 206v22M98.7 206v7M106.3 206v7M113.8 206v7M121.3 206v7M128.8 206v7M136.3 206v13M143.9 206v7M151.4 206v7M158.9 206v7M166.4 206v7M173.9 206v7M181.4 206v22M189.0 206v7M196.5 206v7M204.0 206v7M211.5 206v7M219.0 206v7M226.6 206v13M234.1 206v7M241.6 206v7M249.1 206v7M256.6 206v7M264.1 206v7M271.7 206v22M279.2 206v7M286.7 206v7M294.2 206v7M301.7 206v7M309.3 206v7M316.8 206v13M324.3 206v7M331.8 206v7M339.3 206v7M346.9 206v7M354.4 206v7M361.9 206v22M369.4 206v7M376.9 206v7M384.4 206v7M392.0 206v7M399.5 206v7M407.0 206v13M414.5 206v7M422.0 206v7M429.6 206v7M437.1 206v7M444.6 206v7M452.1 206v22M459.6 206v7M467.1 206v7M474.7 206v7M482.2 206v7M489.7 206v7M497.2 206v13M504.7 206v7M512.3 206v7M519.8 206v7M527.3 206v7M534.8 206v7M542.3 206v22M549.9 206v7M557.4 206v7M564.9 206v7M572.4 206v7M579.9 206v7M587.4 206v13M595.0 206v7M602.5 206v7M610.0 206v7M617.5 206v7M625.0 206v7M632.6 206v22M640.1 206v7M647.6 206v7M655.1 206v7M662.6 206v7M670.1 206v7M677.7 206v13M685.2 206v7M692.7 206v7M700.2 206v7M707.7 206v7M715.3 206v7M722.8 206v22M730.3 206v7M737.8 206v7M745.3 206v7M752.9 206v7M760.4 206v7M767.9 206v13M775.4 206v7M782.9 206v7M790.4 206v7M798.0 206v7M805.5 206v7M813.0 206v22" stroke="#666e75" fill="none"/>
+<text class="m" x="7.0" y="231">2018</text><text class="m" x="97.2" y="231">2019</text><text class="m" x="187.4" y="231">2020</text><text class="m" x="277.7" y="231">2021</text><text class="m" x="367.9" y="231">2022</text><text class="m" x="458.1" y="231">2023</text><text class="m" x="548.3" y="231">2024</text><text class="m" x="638.6" y="231">2025</text><text class="m" x="728.8" y="231">2026</text>
+<g transform="translate(1 206)"><rect class="grow" y="-1.5" width="812" height="3" fill="#f5803e"/></g>
+<g class="slide"><circle class="pulse" cx="813" cy="206" r="6" fill="#f5803e"/><circle cx="813" cy="206" r="6" fill="#f5803e"/></g>
+</svg>
